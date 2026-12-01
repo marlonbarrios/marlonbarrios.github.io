@@ -251,6 +251,13 @@ export const ontology: OntologyEntry[] = [
     text: "An app to track from one to four bodies, and to send different kinds of data. Chosen points can go out as MIDI or as OSC. It tracks 46 points per person, including all five fingertips. Nothing is uploaded. The tracking happens on the machine in front of you.",
   },
   {
+    name: "I Hear You",
+    kind: "Project",
+    href: "/projects/i-hear-you",
+    terms: ["Technologies of Care", "captions", "hearing", "free", "MIT"],
+    text: "Live captions for people who are hard of hearing. You open it, tap one button, and whatever anyone says shows up as very large text. It is free to use. There is no account, no API key, and no subscription.",
+  },
+  {
     name: "Digressions in Latent Space",
     kind: "Project",
     href: "/projects/digressions-in-latent-space",
@@ -380,6 +387,13 @@ export const ontology: OntologyEntry[] = [
     href: "/about",
     terms: ["MIT", "GitHub", "epistemic sharing"],
     text: "Works are published under open-source licenses as epistemic sharing and community care. Code on GitHub is released under the MIT License.",
+  },
+  {
+    name: "Technologies of Care",
+    kind: "Concept",
+    href: "/projects/i-hear-you",
+    terms: ["hearing", "captions", "access", "free"],
+    text: "Tools made so people can keep sharing care. I Hear You is live captions for people who are hard of hearing, and it is free to use.",
   },
   {
     name: "Center for Arts, Migration, and Entrepreneurship",
@@ -574,6 +588,8 @@ export const ontologyRelations: Array<[string, string]> = [
   ["Proximities", "Open source"],
   ["Body Multi-Tracker", "Proximities"],
   ["Body Multi-Tracker", "Open source"],
+  ["I Hear You", "Open source"],
+  ["I Hear You", "Technologies of Care"],
   ["Body Multi-Tracker", "Complex embodiment"],
   ["Proteans", "Open source"],
   ["Hybrid Intelligences", "Cognitive assemblage"],

@@ -201,6 +201,15 @@ export const projects: Project[] = [
     hrefLabel: "Open the live app",
   },
   {
+    slug: "i-hear-you",
+    title: "I Hear You",
+    line: "Technologies of Care",
+    summary:
+      "Live captions for people who are hard of hearing. You open it, tap one button, and whatever anyone says shows up as very large text. It is free to use.",
+    href: "https://marlonbarrios.github.io/i_hear_you/",
+    hrefLabel: "Open the live app",
+  },
+  {
     slug: "digressions-in-latent-space",
     title: "Digressions in Latent Space",
     line: "Album",

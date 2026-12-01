@@ -24,6 +24,7 @@ import { Futurama } from "@/components/futurama";
 import { ExtraordinaryAlien } from "@/components/extraordinary-alien";
 import { Proximities } from "@/components/proximities";
 import { BodyMultiTracker } from "@/components/body-multi-tracker";
+import { IHearYou } from "@/components/i-hear-you";
 import { InterviewsPressWritings } from "@/components/interviews-press-writings";
 import { InteractiveGenerativeVideos } from "@/components/interactive-generative-videos";
 import { Proteans } from "@/components/proteans";
@@ -159,6 +160,10 @@ async function ProjectDetail({
 
   if (slug === "body-multi-tracker") {
     return <BodyMultiTracker />;
+  }
+
+  if (slug === "i-hear-you") {
+    return <IHearYou />;
   }
 
   if (slug === "interviews-press-writings") {
