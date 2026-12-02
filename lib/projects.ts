@@ -14,6 +14,7 @@ export type Project = {
   };
   imageDir?: string;
   imageDirs?: string[];
+  coverPosition?: "top";
 };
 
 export const projects: Project[] = [
@@ -205,9 +206,10 @@ export const projects: Project[] = [
     title: "I Hear You",
     line: "Technologies of Care",
     summary:
-      "Live captions for people who are hard of hearing. You open it, tap one button, and whatever anyone says shows up as very large text. It is free to use.",
+      "Live captions for people who are hard of hearing. You open it, tap one button, and whatever anyone says shows up as very large text. Tap a message to save all of it. It is free to use.",
     href: "https://marlonbarrios.github.io/i_hear_you/",
     hrefLabel: "Open the live app",
+    coverPosition: "top",
   },
   {
     slug: "digressions-in-latent-space",

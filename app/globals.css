@@ -1146,6 +1146,20 @@ a.project-line:hover {
   line-height: 1.45;
 }
 
+.phone-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 20rem));
+  gap: 1.75rem 1.25rem;
+  margin-top: 1.75rem;
+  justify-content: start;
+}
+
+.phone-shots .project-figure {
+  width: 100%;
+  max-width: 20rem;
+  margin: 0;
+}
+
 .video {
   max-width: 52rem;
   margin: 1rem 0 0;

@@ -9,6 +9,7 @@ export type ProjectCard = {
   title: string;
   line?: string;
   lineHref?: string;
+  coverPosition?: "top";
   images: string[];
 };
 
@@ -46,6 +47,11 @@ export function ProjectCardList({ cards }: { cards: ProjectCard[] }) {
                       fill
                       sizes="(max-width: 720px) 100vw, 33vw"
                       priority={index === 0}
+                      style={
+                        card.coverPosition === "top"
+                          ? { objectPosition: "center top" }
+                          : undefined
+                      }
                     />
                   </span>
                 ) : null}

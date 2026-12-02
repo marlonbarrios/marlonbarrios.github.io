@@ -10,6 +10,7 @@ export function ProjectCardsFallback() {
         title: project.title,
         line: project.line,
         lineHref: project.lineHref,
+        coverPosition: project.coverPosition,
         images: [],
       }))}
     />
@@ -22,6 +23,7 @@ export async function ProjectCards() {
     title: project.title,
     line: project.line,
     lineHref: project.lineHref,
+    coverPosition: project.coverPosition,
         images: (project.imageDirs ?? [
           project.imageDir ?? project.slug,
         ]).flatMap((dir) => listProjectImageSrcs(dir)),
