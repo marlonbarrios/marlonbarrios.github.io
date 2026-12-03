@@ -28,7 +28,9 @@ export function InteractiveGenerativeVideos() {
           into{" "}
           <Link href="/projects/born-in-latent-space">Born in Latent Space</Link>.
           Placed together in a room, as an assembly, they are what I call a
-          stable landscape.
+          stable landscape. The game{" "}
+          <Link href="/projects/tonguezap">TongueZap</Link> can be part of
+          that assembly.
         </p>
       </div>
 

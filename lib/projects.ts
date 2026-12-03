@@ -53,6 +53,26 @@ export const projects: Project[] = [
     imageDir: "born-in-latent-space/uf",
   },
   {
+    slug: "tonguezap",
+    title: "TongueZap",
+    line: "Part of Born in Latent Space",
+    lineHref: "/projects/born-in-latent-space",
+    summary:
+      "A webcam game. You become a chameleon and catch flies by opening your mouth. Part of Born in Latent Space, and it can also sit in a stable landscape.",
+    href: "https://marlonbarrios.github.io/tonguezap/",
+    hrefLabel: "Open the live app",
+  },
+  {
+    slug: "impossible-simplicity",
+    title: "Impossible Simplicity",
+    line: "Part of Born in Latent Space",
+    lineHref: "/projects/born-in-latent-space",
+    summary:
+      "An interactive video. The camera follows the body, and the image moves with the gesture. Made at Lake Studios Berlin in February 2024, as part of Born in Latent Space.",
+    href: "https://marlonbarrios.github.io/impossiblesimplicity/",
+    hrefLabel: "Open the live app",
+  },
+  {
     slug: "unstable-landscapes",
     title: "UnstableLandscapes",
     line: "Distributed environment",
@@ -68,6 +88,16 @@ export const projects: Project[] = [
       "I initiated this with María Luisa Angulo during Beyond Gravity at DIPOD / Theater im Depot, Dortmund, October 2025. A Synthetic Media Space, ongoing.",
     href: "https://marlonbarrios.github.io/tectonics_of-_otherness/",
     hrefLabel: "Open the project site",
+  },
+  {
+    slug: "decolonial-ai",
+    title: "Decolonial AI chatbot",
+    line: "Part of The Tectonics of Otherness",
+    lineHref: "/projects/tectonics-of-otherness",
+    summary:
+      "A voice chatbot about technology, colonialism, and resistance. María Luisa Angulo and I made it as part of The Tectonics of Otherness. I also use it sometimes in the lecture-performance Born in Latent Space.",
+    href: "https://pangea-ia-bj2o2.vercel.app/?agentConfig=Pangea_IA",
+    hrefLabel: "Open the live app",
   },
   {
     slug: "dark-enlightenment",

@@ -105,7 +105,15 @@ export async function BornInLatentSpace() {
             Within this system, I perform through a fully embodied practice that
             integrates storytelling, singing, movement, and at times DJing or
             VJing, alongside the live use of real-time computational and AI-based
-            tools and movement scores. Voice, gesture, and physical action
+            tools, including the{" "}
+            <Link href="/projects/decolonial-ai">Decolonial AI chatbot</Link>{" "}
+            and the game{" "}
+            <Link href="/projects/tonguezap">TongueZap</Link>, the interactive
+            video{" "}
+            <Link href="/projects/impossible-simplicity">
+              Impossible Simplicity
+            </Link>
+            , and movement scores. Voice, gesture, and physical action
             operate as interfaces, as ways of thinking and sensing within an
             expanded ecology of cognition. The body does not represent the
             system; it participates in it, entangled in processes of generation,
@@ -187,6 +195,22 @@ export async function BornInLatentSpace() {
 
       <h2>Born in Latent Space has been presented at</h2>
       <ul className="record">
+        <li>
+          <strong>Born in Latent Space with Marlon Barrios Solano</strong>, part
+          of Miami Art Week, MDC Wolfson Auditorium, 1261, 300 NE 2nd Ave.,
+          Miami, FL 33132 — Monday, November 30, 2026, 2PM
+        </li>
+        <li>
+          <strong>Born in Latent Space – Section (Canonical)</strong>, Lake
+          Studios Berlin, Body Digital 2026 — November 2026 —{" "}
+          <a
+            href="https://lakestudiosberlin.com/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            lakestudiosberlin.com
+          </a>
+        </li>
         <li>
           <strong>
             Born in Latent Space – Spring Into Dance, School of Theatre and
@@ -276,26 +300,6 @@ export async function BornInLatentSpace() {
 
       {submerge[5]}
       </PhotoOrder>
-
-      <h2>Upcoming performances and residencies</h2>
-      <ul className="record">
-        <li>
-          <strong>Born in Latent Space – Lake Studios Berlin</strong>, Body
-          Digital 2026 — November 2026 —{" "}
-          <a
-            href="https://lakestudiosberlin.com/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            lakestudiosberlin.com
-          </a>
-        </li>
-        <li>
-          <strong>Born in Latent Space with Marlon Barrios Solano</strong>, part
-          of Miami Art Week, MDC Wolfson Auditorium, 1261, 300 NE 2nd Ave.,
-          Miami, FL 33132 — Monday, November 30, 2026, 2PM
-        </li>
-      </ul>
 
       <h2>Support</h2>
       <div className="prose">

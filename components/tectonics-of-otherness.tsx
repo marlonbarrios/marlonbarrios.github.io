@@ -120,7 +120,9 @@ export async function TectonicsOfOtherness() {
           Visitors are invited to engage through an array of interactive
           interfaces, activities, and applications, designed as portals for
           encounter. Each app or installation functions as a conceptual node,
-          part of a living and adaptive ecosystem.
+          part of a living and adaptive ecosystem. One of those interfaces is
+          the{" "}
+          <Link href="/projects/decolonial-ai">Decolonial AI chatbot</Link>.
         </p>
         <p>
           The project opened on October 1st at 6:00 p.m. with{" "}

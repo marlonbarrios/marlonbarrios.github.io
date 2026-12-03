@@ -25,6 +25,9 @@ import { ExtraordinaryAlien } from "@/components/extraordinary-alien";
 import { Proximities } from "@/components/proximities";
 import { BodyMultiTracker } from "@/components/body-multi-tracker";
 import { IHearYou } from "@/components/i-hear-you";
+import { DecolonialAI } from "@/components/decolonial-ai";
+import { TongueZap } from "@/components/tonguezap";
+import { ImpossibleSimplicity } from "@/components/impossible-simplicity";
 import { InterviewsPressWritings } from "@/components/interviews-press-writings";
 import { InteractiveGenerativeVideos } from "@/components/interactive-generative-videos";
 import { Proteans } from "@/components/proteans";
@@ -164,6 +167,18 @@ async function ProjectDetail({
 
   if (slug === "i-hear-you") {
     return <IHearYou />;
+  }
+
+  if (slug === "decolonial-ai") {
+    return <DecolonialAI />;
+  }
+
+  if (slug === "tonguezap") {
+    return <TongueZap />;
+  }
+
+  if (slug === "impossible-simplicity") {
+    return <ImpossibleSimplicity />;
   }
 
   if (slug === "interviews-press-writings") {
