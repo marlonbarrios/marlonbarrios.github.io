@@ -11,6 +11,7 @@ const filters: Array<{
 }> = [
   { id: "All", label: "All", count: "entries" },
   { id: "Project", label: "Projects", count: "projects" },
+  { id: "App", label: "Apps", count: "apps" },
   { id: "Concept", label: "Concepts", count: "concepts" },
   { id: "Context", label: "Contexts", count: "contexts" },
 ];
@@ -49,7 +50,7 @@ export function OntologyIndex() {
             id="ontology-query"
             type="search"
             value={query}
-            placeholder="A project, concept, or context"
+            placeholder="A project, app, concept, or context"
             onChange={(event) => setQuery(event.target.value)}
           />
         </label>

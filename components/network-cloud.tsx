@@ -8,7 +8,7 @@ import { mountNetwork } from "@/components/network-sketch";
 function selectedKind(): OntologyKind | "All" {
   const checked = document.querySelector<HTMLInputElement>('input[name="stage-kind"]:checked');
   const value = checked?.value;
-  if (value === "Project" || value === "Concept" || value === "Context") return value;
+  if (value === "Project" || value === "App" || value === "Concept" || value === "Context") return value;
   return "All";
 }
 

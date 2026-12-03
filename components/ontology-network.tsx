@@ -10,6 +10,7 @@ import { mountNetwork } from "@/components/network-sketch";
 const kinds: Array<OntologyKind | "All"> = [
   "All",
   "Project",
+  "App",
   "Concept",
   "Context",
 ];
@@ -17,6 +18,7 @@ const kinds: Array<OntologyKind | "All"> = [
 const kindLabel: Record<OntologyKind | "All", string> = {
   All: "All",
   Project: "Projects",
+  App: "Apps",
   Concept: "Concepts",
   Context: "Contexts",
 };
@@ -24,7 +26,7 @@ const kindLabel: Record<OntologyKind | "All", string> = {
 function selectedKind(root: ParentNode | null): OntologyKind | "All" {
   const checked = root?.querySelector<HTMLInputElement>('input[name="network-kind"]:checked');
   const value = checked?.value;
-  if (value === "Project" || value === "Concept" || value === "Context") return value;
+  if (value === "Project" || value === "App" || value === "Concept" || value === "Context") return value;
   return "All";
 }
 
@@ -152,6 +154,7 @@ export function OntologyNetwork() {
         <p className="ontology-net-status">
           <span data-for="All">{ontology.length} nodes</span>
           <span data-for="Project">{ontology.filter((entry) => entry.kind === "Project").length} projects</span>
+          <span data-for="App">{ontology.filter((entry) => entry.kind === "App").length} apps</span>
           <span data-for="Concept">{ontology.filter((entry) => entry.kind === "Concept").length} concepts</span>
           <span data-for="Context">{ontology.filter((entry) => entry.kind === "Context").length} contexts</span>
         </p>

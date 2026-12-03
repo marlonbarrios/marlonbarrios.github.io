@@ -13,7 +13,7 @@ export function InteractiveGenerativeVideos() {
       <h1>Interactive Generative Videos</h1>
       <div className="prose">
         <p>
-          A collection of works that combine video made earlier with AI, each
+          A collection of apps that carry video made earlier with AI, each
           one drawn from the concept of its installation. The music is also
           made with AI. I designed it, and I am responsible for the concept
           and the programming. In the browser the same video
@@ -34,7 +34,7 @@ export function InteractiveGenerativeVideos() {
         </p>
       </div>
 
-      <h2>Relentless Epistemic Acts</h2>
+      <h2 id="relentless-epistemic-acts">Relentless Epistemic Acts</h2>
       <p className="dek">
         Single-channel video installation · Interactive / generative version
       </p>
@@ -124,7 +124,7 @@ export function InteractiveGenerativeVideos() {
         </a>
       </p>
 
-      <h2>Barely There / I Am Home in Latent Space</h2>
+      <h2 id="barely-there">Barely There / I Am Home in Latent Space</h2>
       <p className="dek">
         An interactive video and generative installation
       </p>
@@ -191,7 +191,7 @@ export function InteractiveGenerativeVideos() {
         </a>
       </p>
 
-      <h2>Boys Will Be Proud</h2>
+      <h2 id="boys-will-be-proud">Boys Will Be Proud</h2>
       <p className="dek">A satirical AI-generated anthem</p>
       <p className="byline">
         Built with p5.js, the Web Audio API, and generative AI
@@ -255,7 +255,7 @@ export function InteractiveGenerativeVideos() {
         </a>
       </p>
 
-      <h2>All Watched Over by Machines of Loving Grace</h2>
+      <h2 id="machines-of-loving-grace">All Watched Over by Machines of Loving Grace</h2>
       <p className="dek">
         Single-channel video installation · December 2024
       </p>
@@ -310,7 +310,7 @@ export function InteractiveGenerativeVideos() {
         </a>
       </p>
 
-      <h2>We Came to Rule</h2>
+      <h2 id="we-came-to-rule">We Came to Rule</h2>
       <p className="dek">A dark anthem of conquest</p>
       <p className="byline">
         With María Luisa Angulo · Decolonizing the Digital
@@ -400,7 +400,7 @@ export function InteractiveGenerativeVideos() {
         </a>
       </p>
 
-      <h2>Glitch Sanctum</h2>
+      <h2 id="glitch-sanctum">Glitch Sanctum</h2>
       <p className="dek">
         An interactive audiovisual installation and performance system
       </p>
@@ -456,6 +456,35 @@ export function InteractiveGenerativeVideos() {
         </a>
         <a
           href="https://github.com/marlonbarrios/glitch_sanctum"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Open-source code
+        </a>
+      </p>
+
+      <h2 id="she-has-good-genes">She Has Good Genes</h2>
+      <p className="dek">An app that carries the video</p>
+
+      <div className="prose">
+        <p>
+          <em>She Has Good Genes</em> pairs a portrait of Francis Galton, who
+          originated eugenics, with the voice from the American Eagle
+          advertisement. The title plays on genes and jeans. Press Space to
+          play or pause. Press F for fullscreen.
+        </p>
+      </div>
+
+      <p className="links">
+        <a
+          href="https://marlonbarrios.github.io/she_has_good_genes/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Enter the live piece
+        </a>
+        <a
+          href="https://github.com/marlonbarrios/she_has_good_genes"
           target="_blank"
           rel="noreferrer"
         >

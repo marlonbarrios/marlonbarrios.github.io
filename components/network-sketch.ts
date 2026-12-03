@@ -25,6 +25,8 @@ const shortName: Record<string, string> = {
   "My House Is Your House": "My House",
   "Body Multi-Tracker": "Body Tracker",
   "Bauhaus Time Traveler": "Bauhaus Traveler",
+  "Decolonial AI chatbot": "Decolonial AI",
+  "Relentless Epistemic Acts": "Epistemic Acts",
 };
 
 type Body = {
@@ -91,6 +93,7 @@ export async function mountNetwork(host: HTMLElement, controls: NetworkControls)
         muted: value("--muted"),
         bg: value("--bg"),
         project: value("--node-project"),
+        app: value("--node-app"),
         concept: value("--node-concept"),
         context: value("--node-context"),
       };
@@ -98,6 +101,7 @@ export async function mountNetwork(host: HTMLElement, controls: NetworkControls)
 
     function colorOf(kind: OntologyKind, colors: ReturnType<typeof palette>) {
       if (kind === "Project") return colors.project;
+      if (kind === "App") return colors.app;
       if (kind === "Concept") return colors.concept;
       return colors.context;
     }
@@ -293,8 +297,14 @@ export async function mountNetwork(host: HTMLElement, controls: NetworkControls)
           p.rectMode(p.CENTER);
           p.square(0, 0, body.name === hovered ? 12 : 9);
           p.pop();
+        } else if (body.kind === "App") {
+          p.push();
+          p.translate(body.pos.x, body.pos.y);
+          p.rectMode(p.CENTER);
+          p.square(0, 0, body.name === hovered ? 14 : 11, 3);
+          p.pop();
         } else {
-          const diameter = body.kind === "Project" ? 16 : body.kind === "Concept" ? 13 : 12;
+          const diameter = body.kind === "Project" ? 16 : 13;
           p.circle(body.pos.x, body.pos.y, body.name === hovered ? diameter + 4 : diameter);
         }
       }

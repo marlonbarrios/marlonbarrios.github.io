@@ -5,12 +5,13 @@ import { ontology, type OntologyKind } from "@/lib/ontology";
 export const metadata: Metadata = {
   title: "Network",
   description:
-    "A gravitational cloud of the projects, concepts, and contexts on this site. Each node links to its place.",
+    "A gravitational cloud of the projects, apps, concepts, and contexts on this site. Each node links to its place.",
 };
 
 const filters: Array<{ id: OntologyKind | "All"; label: string }> = [
   { id: "All", label: "All" },
   { id: "Project", label: "Projects" },
+  { id: "App", label: "Apps" },
   { id: "Concept", label: "Concepts" },
   { id: "Context", label: "Contexts" },
 ];
@@ -23,6 +24,7 @@ function countOf(id: OntologyKind | "All") {
 const countLabel: Record<OntologyKind | "All", string> = {
   All: "nodes",
   Project: "projects",
+  App: "apps",
   Concept: "concepts",
   Context: "contexts",
 };

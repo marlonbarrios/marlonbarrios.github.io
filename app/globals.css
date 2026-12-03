@@ -8,6 +8,7 @@
   --bg-rgb: 243, 239, 230;
   --node-project: #d4653a;
   --node-piece: #c4962e;
+  --node-app: #c4962e;
   --node-concept: #2f8f86;
   --node-context: #b15b8e;
 }
@@ -22,6 +23,7 @@
   --bg-rgb: 18, 17, 15;
   --node-project: #e8885c;
   --node-piece: #e2c06a;
+  --node-app: #e2c06a;
   --node-concept: #6ecfc4;
   --node-context: #e09ac4;
 }
@@ -352,6 +354,7 @@ main {
 }
 
 .ontology:has(#ontology-kind-Project:checked) .ontology-section:not([data-kind="Project"]),
+.ontology:has(#ontology-kind-App:checked) .ontology-section:not([data-kind="App"]),
 .ontology:has(#ontology-kind-Piece:checked) .ontology-section:not([data-kind="Piece"]),
 .ontology:has(#ontology-kind-Concept:checked) .ontology-section:not([data-kind="Concept"]),
 .ontology:has(#ontology-kind-Context:checked) .ontology-section:not([data-kind="Context"]) {
@@ -359,6 +362,7 @@ main {
 }
 
 .ontology:has(#ontology-kind-Project:checked) .ontology-live [data-for="Project"],
+.ontology:has(#ontology-kind-App:checked) .ontology-live [data-for="App"],
 .ontology:has(#ontology-kind-Piece:checked) .ontology-live [data-for="Piece"],
 .ontology:has(#ontology-kind-Concept:checked) .ontology-live [data-for="Concept"],
 .ontology:has(#ontology-kind-Context:checked) .ontology-live [data-for="Context"] {
@@ -382,6 +386,7 @@ main {
 }
 
 .kind-swatch[data-kind="Project"] { background: var(--node-project); }
+.kind-swatch[data-kind="App"] { background: var(--node-app); }
 .kind-swatch[data-kind="Piece"] { background: var(--node-piece); }
 .kind-swatch[data-kind="Concept"] { background: var(--node-concept); }
 .kind-swatch[data-kind="Context"] { background: var(--node-context); }
@@ -433,6 +438,7 @@ main {
 }
 
 .network-stage:has(#stage-kind-Project:checked) .network-stage-count [data-for="Project"],
+.network-stage:has(#stage-kind-App:checked) .network-stage-count [data-for="App"],
 .network-stage:has(#stage-kind-Piece:checked) .network-stage-count [data-for="Piece"],
 .network-stage:has(#stage-kind-Concept:checked) .network-stage-count [data-for="Concept"],
 .network-stage:has(#stage-kind-Context:checked) .network-stage-count [data-for="Context"] {
@@ -440,6 +446,7 @@ main {
 }
 
 .network-stage:has(#stage-kind-Project:checked) .net-node:not([data-kind="Project"]),
+.network-stage:has(#stage-kind-App:checked) .net-node:not([data-kind="App"]),
 .network-stage:has(#stage-kind-Piece:checked) .net-node:not([data-kind="Piece"]),
 .network-stage:has(#stage-kind-Concept:checked) .net-node:not([data-kind="Concept"]),
 .network-stage:has(#stage-kind-Context:checked) .net-node:not([data-kind="Context"]) {
@@ -484,6 +491,8 @@ main {
 
 .network-svg .net-node[data-kind="Project"] circle,
 .network-svg .net-node[data-kind="Project"] rect { fill: var(--node-project); }
+.network-svg .net-node[data-kind="App"] circle,
+.network-svg .net-node[data-kind="App"] rect { fill: var(--node-app); }
 .network-svg .net-node[data-kind="Piece"] circle,
 .network-svg .net-node[data-kind="Piece"] rect { fill: var(--node-piece); }
 .network-svg .net-node[data-kind="Concept"] circle,
@@ -590,6 +599,7 @@ body.network-open main {
 }
 
 .ontology-net-wrap:has(#network-kind-Project:checked) .ontology-net-status [data-for="Project"],
+.ontology-net-wrap:has(#network-kind-App:checked) .ontology-net-status [data-for="App"],
 .ontology-net-wrap:has(#network-kind-Piece:checked) .ontology-net-status [data-for="Piece"],
 .ontology-net-wrap:has(#network-kind-Concept:checked) .ontology-net-status [data-for="Concept"],
 .ontology-net-wrap:has(#network-kind-Context:checked) .ontology-net-status [data-for="Context"] {
